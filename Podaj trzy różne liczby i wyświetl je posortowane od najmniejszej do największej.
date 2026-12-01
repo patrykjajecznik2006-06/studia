@@ -1,0 +1,37 @@
+namespace ConsoleApp11
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            byte a, b, c, tmp;
+            Console.WriteLine("Podaj a");
+            a= System.Convert.ToByte(System.Console.ReadLine());
+            
+            Console.WriteLine("Podaj b");
+            b = System.Convert.ToByte(System.Console.ReadLine());
+            
+            Console.WriteLine("Podaj c");
+            c = System.Convert.ToByte(System.Console.ReadLine());
+            // teraz logika programu
+
+            if (a>b)
+            {
+                tmp = a; a= b; b = tmp;
+            }
+
+            if (b > c)
+            {
+                tmp = b; b = c; c = tmp;
+            }
+
+            if (a > b)
+            {
+                tmp = a; a = b; b = tmp;
+            }
+
+            Console.WriteLine(a + " " + b + " " + c);
+
+        }
+    }
+}
