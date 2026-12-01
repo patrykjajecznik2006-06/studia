@@ -1,0 +1,18 @@
+namespace dwa
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Podaj pierwszą liczbę: ");
+            double a = double.Parse(Console.ReadLine());
+
+            Console.Write("Podaj drugą liczbę: ");
+            double b = double.Parse(Console.ReadLine());
+
+            double srednia = (a + b) / 2.0;
+
+            Console.WriteLine($"Średnia arytmetyczna wynosi: {srednia}");
+        }
+    }
+}
