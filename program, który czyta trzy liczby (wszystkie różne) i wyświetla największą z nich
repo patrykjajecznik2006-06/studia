@@ -1,0 +1,28 @@
+namespace trzy
+{
+    internal class Program
+{
+    static void Main(string[] args)
+    {
+        Console.Write("Podaj pierwszą liczbę: ");
+        int a = int.Parse(Console.ReadLine());
+
+        Console.Write("Podaj drugą liczbę: ");
+        int b = int.Parse(Console.ReadLine());
+
+        Console.Write("Podaj trzecią liczbę: ");
+        int c = int.Parse(Console.ReadLine());
+
+        if (a > b)
+            if (a > c)
+                Console.WriteLine($"Największa liczba to: {a}");
+            else
+                Console.WriteLine($"Największa liczba to: {c}");
+        else
+            if (b > c)
+                Console.WriteLine($"Największa liczba to: {b}");
+            else
+                Console.WriteLine($"Największa liczba to: {c}");
+    }
+}
+}
