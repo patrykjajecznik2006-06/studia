@@ -1,0 +1,10 @@
+namespace ConsoleApp9
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine(Math.Pow(Math.Sqrt(2), Math.Sqrt(3)) - Math.Pow(Math.Sqrt(3), Math.Sqrt(2)));
+        }
+    }
+}
