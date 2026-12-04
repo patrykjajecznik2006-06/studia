@@ -1,0 +1,24 @@
+namespace _3._6
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int a, b, licznik =0;
+            long wynik = 1;
+            Console.WriteLine("Podaj liczbe do spotęgowania: ");
+            a = int.Parse(Console.ReadLine() ?? "0");
+
+            Console.WriteLine("Podaj do której potęgi chcesz podnieść liczbę: ");
+            b = int.Parse(Console.ReadLine() ?? "0");
+            int suma = a;
+
+            while (licznik<b)
+            {
+                wynik *= a;
+                licznik++;
+            }
+            Console.WriteLine(wynik);
+        }
+    }
+}

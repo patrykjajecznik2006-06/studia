@@ -1,0 +1,27 @@
+namespace _3._4
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            
+                
+                double suma = 0.0;
+
+                for (int n = 0; n <= 100; n++)
+                {
+                    double licznik = Math.Pow(-1, n);
+                    double mianownik = 2 * n + 1;
+                    suma += licznik / mianownik;
+                }
+
+                Console.WriteLine($"Suma szeregu (przybliżenie pi/4): {suma}");
+
+                double piPrzyblizenie = suma * 4;
+                Console.WriteLine($"Przybliżona wartość liczby pi: {piPrzyblizenie}");
+
+            Console.WriteLine($"O ile się różni od prawdziwej PI {piPrzyblizenie - Math.PI}");
+            }
+        }
+
+    }

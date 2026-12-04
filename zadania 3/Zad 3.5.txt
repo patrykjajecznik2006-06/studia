@@ -1,0 +1,20 @@
+namespace _3._5
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+      
+            double Kapitalzero = 10000;
+            int liczbaokresow = 12;
+
+            for (int i=1;i<=liczbaokresow;i++)
+            {
+                Console.WriteLine($"Miesiąc: {i}, Odsetki: {Kapitalzero * 0.05 / 12.0}");
+                Kapitalzero += Kapitalzero * 0.05/ 12.0;
+            }
+
+            Console.WriteLine($"Do wypłaty {Kapitalzero:C}.");
+        }
+    }
+}

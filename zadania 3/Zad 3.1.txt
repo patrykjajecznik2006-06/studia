@@ -1,0 +1,21 @@
+namespace zad_3._1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int suma = 0, liczbadodan = 0, a;
+            
+            while (suma <= 100)
+            {
+                Console.WriteLine("Podaj liczbe: ");
+                a = int.Parse(Console.ReadLine() ?? "0");
+                liczbadodan++;
+                suma += a;
+            }
+
+            Console.WriteLine($"Suma wynosi: {suma}");
+            Console.WriteLine($"Liczb zostało dodane: {liczbadodan}");
+        }
+    }
+}

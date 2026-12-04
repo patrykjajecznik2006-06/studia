@@ -1,0 +1,25 @@
+namespace _3._3
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 125;
+            int i = 1;
+            int dodania = 0;
+            int suma = 0;
+
+            while (suma<=a)
+            {
+                suma = suma + i;
+                ++dodania;
+                i++;
+            }
+
+            Console.WriteLine($"Należy dodać {dodania} liczb aby suma była większa od {a}");
+
+
+
+        }
+    }
+}

@@ -1,0 +1,21 @@
+namespace _3._2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int suma = 0;
+            Console.WriteLine("Podaj ile chcesz dodać liczb: ");
+            int ile = int.Parse(Console.ReadLine() ?? "0");
+
+            while (ile >=0) 
+            {
+
+                suma += ile;
+                ile--;
+            }
+
+            Console.WriteLine($"Suma wynosi: {suma}");
+        }
+    }
+}
